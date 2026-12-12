@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://m-rashad-dev.github.io/food/</loc>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://m-rashad-dev.github.io/food/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/og-image.jpg</image:loc><image:title>مكتب خالد عبدالله غيثان العمري للمحاماة</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/litigation-justice-scales.webp</image:loc><image:title>خدمات التقاضي والترافع</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/criminal-defense-court.webp</image:loc><image:title>القضايا الجنائية</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/commercial-cases-riyadh.webp</image:loc><image:title>القضايا التجارية</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/enforcement-debt-collection.webp</image:loc><image:title>قضايا التنفيذ وتحصيل الديون</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/labor-cases.webp</image:loc><image:title>القضايا العمالية</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/real-estate-cases.webp</image:loc><image:title>القضايا العقارية</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/family-inheritance-cases.webp</image:loc><image:title>قضايا الأحوال الشخصية والتركات</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/contract-drafting.webp</image:loc><image:title>صياغة العقود والاتفاقيات</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/legal-consultation.webp</image:loc><image:title>الاستشارات القانونية</image:title></image:image>
+    <image:image><image:loc>https://m-rashad-dev.github.io/food/assets/img/corporate-legal-services.webp</image:loc><image:title>خدمات الشركات والمؤسسات</image:title></image:image>
+  </url>
+</urlset>
